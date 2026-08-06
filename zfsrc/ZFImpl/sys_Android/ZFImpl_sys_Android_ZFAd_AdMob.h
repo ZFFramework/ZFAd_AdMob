@@ -9,7 +9,6 @@
 
 #include "ZFCore.h"
 #include "ZFImpl/sys_Android/ZFMainEntry_sys_Android.h"
-#include "ZFImpl/sys_Android/ZFImpl_sys_Android_ZFUIKit_impl.h"
 
 ZF_NAMESPACE_GLOBAL_BEGIN
 

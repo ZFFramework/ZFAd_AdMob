@@ -10,7 +10,6 @@
 #include <UIKit/UIKit.h>
 #include "ZFCore.h"
 #include "ZFImpl/sys_iOS/ZFMainEntry_sys_iOS.h"
-#include "ZFImpl/sys_iOS/ZFImpl_sys_iOS_ZFUIKit_impl.h"
 
 ZF_NAMESPACE_GLOBAL_BEGIN
 
