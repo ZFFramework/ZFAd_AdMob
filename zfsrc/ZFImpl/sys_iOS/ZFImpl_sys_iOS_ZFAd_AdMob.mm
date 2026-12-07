@@ -67,7 +67,7 @@ zfautoT<ZFTaskId> ZFImpl_sys_iOS_ZFAd_appIdUpdate(
     ZFLISTENER_1(onStop
             , ZFListener, callback
             ) {
-        ZFCoreArrayRemoveElement(_callbackList, callback);
+        _callbackList.removeElement(callback);
         zfargs.sender().to<ZFTaskIdBasic *>()->stopImpl(zfnull);
     } ZFLISTENER_END()
     return zfobj<ZFTaskIdBasic>(onStop);
